@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#072137,#23767b);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:rgb(156, 155, 155);
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    width:390px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.search{
+    display:flex;
+    gap:10px;
+}
+
+.search input{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.search button{
+    padding:10px 15px;
+    border:none;
+    background:#294664;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.weather{
+    margin-top:20px;
+}
+
+.icon{
+    font-size:60px;
+}
+
+.temp{
+    margin:10px 0;
+}
